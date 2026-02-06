@@ -1,0 +1,90 @@
+<!-- TOPXO MARKETPLACE WEBSITE -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Topxo Marketplace</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: linear-gradient(135deg, #f0f9ff, #e0f2fe); color: #0f172a; }
+    header { background: linear-gradient(90deg, #0284c7, #0ea5e9); padding: 20px; text-align: center; color: white; }
+    header h1 { margin: 0; color: #38bdf8; }
+    nav { padding: 10px; text-align: center; }
+    nav input, nav select { padding: 8px; margin: 5px; border-radius: 6px; border: none; }
+    .owner { text-align: center; margin: 10px; font-size: 14px; }
+    .container { padding: 20px; }
+    .card { background: white; border-radius: 12px; padding: 15px; margin-bottom: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.08); }
+    .card img { width: 100%; border-radius: 10px; }
+    .featured { border: 2px solid gold; }
+    footer { text-align: center; padding: 20px; font-size: 13px; background:#f8fafc; color:#475569; }
+    button { padding: 10px 15px; border: none; border-radius: 8px; background: #38bdf8; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+<header>
+    <h1>TOPXO</h1>
+    <p>Sell Anything • Pay $20 per Listing • Contact Sellers Directly</p>
+    <p><strong>Owner:</strong> Ahmed | Instagram: @warfere_98</p>
+    <a class="btn" href="#sell">Sell a Product</a>
+    <a class="btn" style="background:#00c48c;margin-left:10px;" href="#products">Browse Products</a>
+  </header>
+
+<div class="owner">
+  Owner: <strong>Ahmed</strong> | Instagram: <strong>@warfere_98</strong>
+</div>
+
+<nav>
+    <a href="#products">Products</a>
+    <a href="#categories">Categories</a>
+    <a href="#sell">Sell</a>
+    <a href="#payment">Listing Fee</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+<div class="container">
+
+  <div class="card featured">
+    <h3>⭐ Featured Product</h3>
+    <img src="https://via.placeholder.com/400" />
+    <p>Example Product - Seller sets price</p>
+    <p>Contact Seller: +254XXXXXXXX</p>
+  </div>
+
+  <div class="card">
+    <h3>Upload Your Product</h3>
+    <form>
+      <input type="file" /><br /><br />
+      <input type="text" placeholder="Product name" /><br /><br />
+      <input type="text" placeholder="Your phone number" /><br /><br />
+      <input type="text" placeholder="Country" /><br /><br />
+      <p>Listing Fee: <strong>$20</strong></p>
+      <button type="button" onclick="pay()">Pay & Submit</button>
+    </form>
+  </div>
+
+  <div class="card">
+    <h3>Payment Information</h3>
+    <p>All $20 listing fees are sent to:</p>
+    <p><strong id="ownerNumber">0114386625</strong></p>
+    <p><em>(Owner can change this number anytime in the code)</em></p>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Topxo | Secure Marketplace
+</footer>
+
+<script>
+  // OWNER PAYMENT NUMBER (CHANGE ANYTIME)
+  const OWNER_PAYMENT_NUMBER = "0114386625";
+  document.getElementById("ownerNumber").innerText = OWNER_PAYMENT_NUMBER;
+
+  function pay() {
+    alert("Payment system connected. Seller must send $20 to " + OWNER_PAYMENT_NUMBER + " and wait for approval.");
+  }
+</script>
+
+</body>
+</html>
